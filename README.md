@@ -21,7 +21,7 @@
 * **官方发布页：** [SSRDOG 最新网站发布页-收藏回家不迷路](https://st2.hosbb.com/#/register?code=w9Hqrcb1)
 * **我的邀请码：** [https://dub.sh/NYdmXMY](https://dub.sh/NYdmXMY)
 * **行业地位：** 一家**不在 Telegram 宣传**的 **IEPL 专线**机场，但在 Google、YouTube 上又能看到这家机场的广告，搞得说**低调**不低调的。确实**很少被打**，**稳定性**也还不错。主打**高端**，套餐季付起步；博主早期接触的**高端机场**之一。
-* **博客评测：** [【一线】SSRDOG 专线机场](https://travisblog.qzz.io/article/ssrdog-review)
+* 🎁 最新优惠码与测速见博客评测：[【一线】SSRDOG 专线机场](https://travisblog.qzz.io/article/ssrdog-review)
 
 ---
 
