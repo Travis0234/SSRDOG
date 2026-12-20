@@ -2,7 +2,7 @@
 
 > **更新月日：1219**
 
-**[ 👉 点击此处：前往 SSRDOG 官方注册地址](https://dub.sh/NYdmXMY)**
+**[ 👉 点击此处：前往 SSRDOG 官方注册地址](https://go.travisbreaker34.dpdns.org/ssrdog)**
 
 ### 📝 我的博客
 
@@ -11,8 +11,8 @@
 ### 📖 品牌介绍
 * **官方名称：** SSRDOG (SG)
 * **官网：** [官网](https://dog.ssrdog.com/#/register?code=w9Hqrcb1)
-* **邀请码：** [https://dub.sh/NYdmXMY](https://dub.sh/NYdmXMY)
-* **备用链接：** [备用链接](https://go.travisbreaker34.dpdns.org/ssrdog)
+* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/ssrdog)
+* **备用链接：** [备用链接](https://dub.sh/NYdmXMY)
 * **官方发布页：** [SSRDOG 最新网站发布页-收藏回家不迷路](https://st2.hosbb.com/#/register?code=w9Hqrcb1)
 * **行业地位：** 一家**不在 Telegram 宣传**的 **IEPL 专线**机场，但在 Google、YouTube 上又能看到这家机场的广告，搞得说**低调**不低调的。确实**很少被打**，**稳定性**也还不错。主打**高端**，套餐季付起步；博主早期接触的**高端机场**之一。
 * 🎁 最新优惠码与测速见博客评测：[【一线】SSRDOG 专线机场](https://travisblog.qzz.io/article/ssrdog-review)
@@ -40,7 +40,7 @@
 ---
 
 ### 🚀 快速开始
-1. **[点击这里注册 SSRDOG 账号](https://dub.sh/NYdmXMY)**
+1. **[点击这里注册 SSRDOG 账号](https://go.travisbreaker34.dpdns.org/ssrdog)**
 2. 根据您的设备下载对应客户端（Shadowsocks / AnyTLS / Clash / Surge 等）。
 3. 导入订阅链接，享受极致专线体验！
 
